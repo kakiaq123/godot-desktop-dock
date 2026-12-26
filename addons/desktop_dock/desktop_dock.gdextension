@@ -1,0 +1,9 @@
+[configuration]
+
+entry_symbol = "godot_desktop_dock_init"
+compatibility_minimum = "4.7"
+
+[libraries]
+
+windows.debug.x86_64 = "bin/desktop_dock.windows.x86_64.dll"
+windows.release.x86_64 = "bin/desktop_dock.windows.x86_64.dll"

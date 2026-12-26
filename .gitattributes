@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.dll binary
+*.png binary
+*.gif binary
+
+# Only include the addons folder when downloading from the Asset Store.
+/**        export-ignore
+/addons    !export-ignore
+/addons/** !export-ignore

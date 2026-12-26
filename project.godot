@@ -1,0 +1,24 @@
+config_version=5
+
+[application]
+
+config/name="Desktop Dock"
+run/main_scene="res://addons/desktop_dock/examples/desk_pet/main.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+config/icon="res://addons/desktop_dock/icon.svg"
+
+[display]
+
+window/size/resizable=false
+window/size/borderless=true
+window/size/always_on_top=true
+window/size/transparent=true
+window/per_pixel_transparency/allowed=true
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/desktop_dock/plugin.cfg")
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
